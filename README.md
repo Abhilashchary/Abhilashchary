@@ -54,77 +54,120 @@ I turn requirements into working MVPs, practice competitive programming and orga
 
 ---
 
-## 👑 III · Legendary Conquests — Flagship Engineering
+## 👑 III · Legendary Conquests — Engineering Spotlights
 
-> Selected projects that demonstrate product ownership, system design, data modeling and applied AI. Private source code is withheld; these are portfolio-level case studies.
+> The projects below are selected for **implementation depth and breadth**, not just their names or résumé descriptions. Public projects link to source; private projects are described through high-level, non-sensitive engineering capabilities.
 
-### 🦁 VIRAT ERP — Enterprise Inventory & Billing
-**Private repository · Full-stack business application**
+### 🦁 THE IRON THRONE · VIRAT ERP — Workforce & Contractor Operations
+
+**Flagship project · Private source · Multi-role operations platform**
+
+`React 19` · `TypeScript` · `Express` · `Firebase / Firestore REST` · `XLSX` · `JSZip` · `Tailwind CSS`
+
+**What it tackles:** Workforce administration across contractors, contracts and companies—bringing employee records, assignments, operational reports and audits into one application.
+
+| Built into the repository | Engineering signal |
+|:--|:--|
+| Super-admin, admin and contractor role workflows | Multi-tenant-style authorization and distinct user journeys |
+| Contractor, company and contract management | Domain modeling and relationship-aware workflows |
+| Configurable employee fields and spreadsheet-style editing | Flexible data capture and complex interaction design |
+| Excel imports with mapping, previews and row-level error reporting | Data transformation, validation and bulk operations |
+| Excel exports, profile printing and photo capture | Document generation and browser-device integration |
+| Dashboard, compliance views, reports and audit logs | Reporting, traceability and operational visibility |
+
+**Architecture observed:** React UI, Express API and a Firestore REST-backed application state. *Do not confuse this repository with the separate Virat Billing Software project.*
+
+**Why it stands out:** It combines several interconnected business domains and extensive administrative workflows, making it my most comprehensive operations-oriented project in this portfolio.
+
+### 🐺 KARMIK PRO — Location-Aware Gig Marketplace
+
+**Private source · Organization-focused build · B.Tech major project**
+
+`React` · `TypeScript` · `Supabase` · `PostgreSQL` · `Leaflet` · `React Query`
+
+- **Two-sided marketplace:** Employer job posting, worker discovery, applications and assignment status.
+- **Geospatial matching:** Interactive maps, browser geolocation, location selection and distance filters.
+- **Real-time collaboration:** In-app chat, job notifications and user activity updates.
+- **Marketplace intelligence:** Rule-based recommendations based on skills, location, pay, urgency and recency.
+- **Trust and operations:** Ratings, earnings views, admin dashboards and database access policies.
+
+**Engineering signal:** Geospatial user experience, multi-role workflows, real-time data and domain-specific ranking.
+
+[Explore Karmik Pro demo ↗](https://karmik-pro.vercel.app/dashboard)
+
+### ⚔️ VIRAT BILLING SOFTWARE — Inventory, Sales & Checkout
+
+**Separate private repository · Retail business workflow**
 
 `React` · `TypeScript` · `Supabase` · `PostgreSQL` · `Tailwind CSS`
 
-**Problem:** Bring inventory, sales and billing workflows together in a single application.
+- Product and category management, searchable product lists and stock alerts.
+- Shopping cart, customer details, invoicing and searchable bill history.
+- Dashboard views for sales, products and recent bills.
+- Supabase synchronization with retry logic.
+- **Retry-safe checkout SQL:** A unique checkout request ID and database function help guard against duplicate bills when requests are retried.
 
-- Relational product, category, bill and bill-item workflows.
-- Stock validation, low-stock and expiry monitoring.
-- Customer and payment capture, searchable bill history and printable invoices.
-- Real-time synchronization and dashboard metrics for revenue, sales, products and unique customers.
+**Engineering signal:** Relational billing workflows, transactional thinking, inventory consistency and database migrations.
 
-**Engineering depth:** Relational data modeling, business-rule validation, real-time data synchronization and operational reporting.
+### 🐉 CRYPTOLANG — Cryptography DSL & Compiler
 
-### 🐺 Karmik Pro — Hyperlocal Gig Marketplace
-**Private repository · B.Tech major project · Organization-oriented development**
+**Public source · Compiler design + application security**
 
-`React` · `TypeScript` · `Supabase` · `Leaflet` · `React Query`
+`Python` · `Lexer` · `Recursive-descent parser` · `AST` · `Intermediate representation` · `Static analysis`
 
-**Problem:** Connect local workers and employers through a location-aware marketplace.
+- Lexer, parser, semantic analysis, symbol tables and execution pipeline.
+- Crypto-oriented language constructs and a web-based compiler workbench.
+- Static checks for risky practices, including insecure cipher modes and hardcoded keys.
+- Unit tests for lexical, syntactic and security behavior.
 
-- Worker and employer roles, job posting, applications, assignments and completion workflows.
-- Browser geolocation, interactive maps and distance-based discovery.
-- Real-time chat, notifications, ratings and earnings dashboards.
-- Rule-based job recommendations using skills, distance, pay, urgency and recency.
-- Documented role-based access and database row-level security.
+**Engineering signal:** Language processing, systems fundamentals, secure coding concepts and testing.
 
-**Engineering depth:** Geospatial discovery, multi-role product design, real-time communication and recommendation logic.
+[Explore CryptoLang source ↗](https://github.com/Abhilashchary/CryptoLang)
 
-**Practical context:** Developed for an organization and later extended into my B.Tech major project.
+### 🦅 RESUMEML — Intelligent Resume Matching
 
-[Explore live demo ↗](https://karmik-pro.vercel.app/dashboard)
+**Private source · Applied NLP prototype**
 
-### 🐉 ResumeML — Intelligent Resume Screening
-**Private repository · Applied NLP / AI prototype**
+`React` · `TypeScript` · `TF-IDF` · `Cosine similarity` · `Gemini` · `Supabase Edge Functions`
 
-`React` · `TypeScript` · `TF-IDF` · `Cosine Similarity` · `Gemini` · `Supabase Edge Functions`
+- Browser-side PDF, DOCX and TXT document extraction.
+- Custom TF-IDF implementation in TypeScript and cosine similarity scores.
+- Backend-assisted AI summaries and job-description language review.
+- Ranked results, visualizations and explanations.
 
-**Problem:** Help reviewers compare resume content against job descriptions and identify potentially exclusionary language.
+**Engineering signal:** Implementing text-ranking mathematics, document processing and hybrid deterministic/AI pipelines. *Scores represent content similarity—not hiring suitability.*
 
-- Browser-side PDF, DOCX and TXT parsing.
-- Custom TypeScript TF-IDF vectorization and cosine similarity scoring.
-- AI-assisted candidate summaries and job-description bias flags.
-- Results interface with score visualization and contextual explanations.
+### 🛡️ SECURE IMAGE STEGANOGRAPHY — Encrypted Data Hiding
 
-**Engineering depth:** Text processing, mathematical similarity scoring, AI integration and separation of client-side and server-side responsibilities.
+**Private source · Browser-side security prototype**
 
-*Similarity scores measure textual overlap, not candidate quality; this is a decision-support prototype, not a validated hiring system.*
+`TypeScript` · `Web Crypto API` · `PBKDF2` · `AES-GCM` · `Canvas API`
 
-### 🛡️ ResolGate — Academic Resource Management
-**Public repository · AI-assisted EdTech platform**
+- Passphrase-derived encryption and authenticated decryption using browser cryptographic APIs.
+- Image-based message embedding and extraction.
+- Byte/bit conversion, image processing and payload validation.
 
-`React` · `AI-assisted moderation` · `File management`
+**Engineering signal:** Byte-level manipulation, cryptographic API integration and browser image processing. *A prototype, not a professionally audited security product.*
 
-- Academic resource organization and controlled sharing.
-- AI-assisted content moderation and administrator approval workflows.
-- Expiring sharing links and resource-management interfaces.
+### 🏰 Other notable engineering work
 
-**Engineering depth:** Workflow modeling, access management and AI-assisted content review.
+| Project | Evidence of depth |
+|:--|:--|
+| **Secure Connect Hub** · Private | Role-specific operations dashboards; drivers, coworkers, companies, vehicles, configurable forms and submissions; TanStack Start + Supabase |
+| **Secure Evidence Management MVP** · Private | Academic evidence lifecycle, SHA-256 verification, local hash-linked ledger, chain-of-custody and audit reporting; **demo, not a production blockchain** |
+| **Enchanted Scribe** · Private | Immersive diary interaction, handwritten writing surface, transcription endpoints and original Web Audio ambience |
+| [**AlgoMind**](https://github.com/Abhilashchary/algomind) · Public | DSA tutor with code analysis, learning workflows and Supabase edge functions |
+| [**HyperWeb AI**](https://github.com/Abhilashchary/hyperweb-ai-studio) · Public | Prompt-to-code generator, Monaco editing, preview, undo/redo and downloadable output |
+| [**Hybrid Defect Prediction**](https://github.com/Abhilashchary/Hybrid-Defect-Prediction) · Public | Random Forest with particle swarm optimization for feature selection |
+| [**ResolGate**](https://github.com/Abhilashchary/code-resol-vault) · Public | File sharing, admin approvals, moderation and expiring links |
+| [**AroMi**](https://github.com/Abhilashchary/aromi-wellness-companion) · Public | AI-supported workout, meal-planning, food analysis and coaching interfaces |
+| [**DevOps Daily**](https://github.com/Abhilashchary/DEVOPS-DAILY) · Public | Docker-based builds and GitHub Actions deployment workflow |
 
-[Explore repository ↗](https://github.com/Abhilashchary/code-resol-vault)
-
-<sub>Project capabilities are based on résumé and repository documentation; implementation, security and production performance have not been independently audited.</sub>
+<sub>These descriptions are grounded in repository trees and selected implementation files, with project documentation used as supporting context. They do not assert independent security testing, performance benchmarks or production readiness.</sub>
 
 ---
 
-## 🗡️ IV · The Conquests — More Engineering Projects
+## 🗡️ IV · The Conquests — Public Code Gallery
 
 <table>
 <tr><td width="50%" valign="top"><h3>🐉 CryptoLang</h3><p><code>Compiler design · Python · Cryptography</code></p><p>A domain-specific language and compiler workbench for cryptographic operations.</p><a href="https://github.com/Abhilashchary/CryptoLang"><b>Explore repository ↗</b></a></td><td width="50%" valign="top"><h3>🐺 AlgoMind</h3><p><code>React · TypeScript · AI</code></p><p>Structured DSA practice, progress tracking and AI-assisted code review.</p><a href="https://github.com/Abhilashchary/algomind"><b>Explore repository ↗</b></a> · <a href="https://algomind.lovable.app/">Live demo ↗</a></td></tr>
@@ -146,25 +189,23 @@ I turn requirements into working MVPs, practice competitive programming and orga
 
 </details>
 
-### 🔒 V · Beyond the Wall — Private Portfolio
+### 🔒 V · Beyond the Wall — All Private Repositories
 
-Selected project summaries and anonymized descriptions of private work. Source code and private links are intentionally withheld.
+**Eleven repositories, with no direct private source links.** The six most substantial private projects are discussed above; the rest are represented here.
 
-| Project / area | Portfolio overview |
+| Private repository | Engineering area |
 |:--|:--|
-| Karmik Pro | Hyperlocal gig marketplace |
-| Virat ERP | Inventory and billing application (previously documented) |
-| Resume screening | AI-assisted resume and job-description matching prototype |
-| DSA learning | Companion project for algorithm practice |
-| Community web project | Private web application; personal content omitted |
-| Secure Connect | Private web application; scope not independently verified |
-| AI writing project | Repository title suggests a writing tool; scope unverified |
-| Evidence management MVP | Repository title suggests an evidence management prototype; scope unverified |
-| Billing software | Repository title suggests a billing application; scope unverified |
-| Image steganography | Repository title suggests an image security experiment; scope unverified |
-| Desktop tutorial | Empty repository at time of review; no implementation claimed |
-
-<sub>Some private repositories lack usable documentation; title-based descriptions are explicitly marked unverified. No production readiness or security guarantees are implied.</sub>
+| **virat-erp** | Workforce, contractor, contract and compliance operations |
+| **VIRAT-BILLING-SOFTWARE** | Retail billing, inventory and retry-safe checkout |
+| **karmik-pro** | Geospatial gig marketplace with realtime features |
+| **resume-scout** | TF-IDF document matching and AI-assisted review |
+| **Secure-Image-Steganography** | Browser cryptography and image steganography |
+| **Secure-Evidence-Management-MVP** | Digital forensics demonstration and evidence audit trail |
+| **secure-connect-hub** | Multi-role workforce and operations form platform |
+| **enchanted-scribe-ai** | Immersive interactive diary with audio and transcription |
+| **coderesol-dsa** | AI-assisted DSA code analysis prototype |
+| **CSE-E** | Private class/community scrapbook; member details omitted |
+| **desktop-tutorial** | Empty learning repository at review time |
 
 [Explore public repositories](https://github.com/Abhilashchary?tab=repositories)
 
