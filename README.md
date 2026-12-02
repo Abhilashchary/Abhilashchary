@@ -1,81 +1,70 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:5c0a0a,100:c9a227&height=230&section=header&text=ABHILASH%20CHARY%20VADLA&fontSize=44&fontColor=f5deb3&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20%7C%20Founder%20of%20Code%20Resol&descSize=16&descColor=c9a227&descAlignY=58" width="100%"/>
+<img src="./assets/house-banner.svg" width="100%" alt="Abhilash Chary Vadla — House Code Resol, Full-stack engineering, AI/ML and systems"/>
 
-<a href="https://github.com/Abhilashchary">
-  <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=24&duration=3200&pause=900&color=C9A227&center=true&vCenter=true&width=760&lines=%E2%9A%94%EF%B8%8F+A+Commit+Always+Pays+Its+Debts;%F0%9F%90%89+Full-Stack+%C2%B7+AI%2FML+%C2%B7+Systems;%F0%9F%A6%81+LeetCode+1863+%C2%B7+Top+5.93%25;%F0%9F%90%BA+Winter+Is+Coming...+So+Is+My+Next+Deploy;%F0%9F%91%91+Founder+%26+Team+Lead+%E2%80%94+Code+Resol" alt="Typing SVG" />
-</a>
+### ⚔️ A COMMIT ALWAYS PAYS ITS DEBTS ⚔️
 
-<br/>
+[Portfolio](https://abhilashchary.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/coderesol/) · [Repositories](https://github.com/Abhilashchary?tab=repositories) · [Email](mailto:vadlaabhilashchary3333@gmail.com)
 
-![Realm](https://img.shields.io/badge/Realm-Hyderabad,_India-5c0a0a?style=for-the-badge&labelColor=0d1117&color=c9a227)
-![House](https://img.shields.io/badge/House-Code_Resol-5c0a0a?style=for-the-badge&labelColor=0d1117&color=c9a227)
-![Rank](https://img.shields.io/badge/LeetCode-1863-5c0a0a?style=for-the-badge&logo=leetcode&logoColor=c9a227&labelColor=0d1117&color=c9a227)
-![CGPA](https://img.shields.io/badge/CGPA-8.8-5c0a0a?style=for-the-badge&labelColor=0d1117&color=c9a227)
+![House](https://img.shields.io/badge/HOUSE-CODE_RESOL-C9A227?style=for-the-badge&labelColor=161016)
+![Realm](https://img.shields.io/badge/REALM-HYDERABAD-781F2B?style=for-the-badge&labelColor=161016)
+![Class](https://img.shields.io/badge/CSE-2023--2027-C9A227?style=for-the-badge&labelColor=161016)
 
 </div>
 
 ---
 
-## 🏰 &nbsp;The Lord of the Realm
+## 🏰 I · The Lord of the Realm
 
-```yaml
-name:      Abhilash Chary Vadla
-title:     Founder & Team Lead, Code Resol (Tech Community)
-seat:      CMR Technical Campus, Hyderabad  ·  B.Tech CSE (2023–2027)
-houseWords: "Ship it. Then ship it better."
-arsenal:   [C++, Java, Python, SQL, React, TypeScript, Supabase]
-currently: Forging full-stack products, AI tools and a strong DSA arsenal
-```
+**Abhilash Chary Vadla** — Computer Science undergraduate at CMR Technical Campus, founder & team lead of **Code Resol**, and a builder of full-stack applications, AI-assisted tools and applied ML prototypes.
 
-Computer Science undergraduate and founder of **Code Resol**, building full-stack products, AI-assisted developer tools and applied machine learning prototypes. My work spans marketplaces, ERP, EdTech, file management and deployment automation. I enjoy turning requirements into working MVPs, solving algorithmic problems and organizing technical workshops and hackathons.
+I turn requirements into working MVPs, practice competitive programming and organize technical workshops and hackathons.
+
+| ⚔️ Calling | 🛡️ Foundation | 👑 House words |
+|:--|:--|:--|
+| Full-stack · AI/ML · Systems | B.Tech CSE · CGPA 8.8 | Ship it. Then ship it better. |
 
 ---
 
-## ⚔️ &nbsp;The Great Houses (Skills)
+## 🐉 II · The Great Houses — Technical Arsenal
 
-| 🐺 House of C++ | 🦁 House of the Web | 🐉 House of AI |
-|:---:|:---:|:---:|
-| *Primary tongue. DSA, OOP, competitive battles.* | *React, TypeScript, Supabase, Tailwind, PostgreSQL.* | *Gemini, ChatGPT, Claude, Perplexity, Lovable, Bolt.new, Google AI Studio.* |
+| House | Domain | Weapons of choice |
+|:--|:--|:--|
+| 🐺 Stark | Programming & DSA | C++, Java, Python, SQL |
+| 🦁 Lannister | Full-stack engineering | React, TypeScript, Tailwind, Supabase, PostgreSQL |
+| 🐉 Targaryen | AI & applied ML | Gemini, scikit-learn, FastAPI, Streamlit, Whisper |
+| 🦌 Baratheon | Infrastructure & delivery | Docker, GitHub Actions, Vercel, Render |
+| 🦅 Arryn | Mobile & systems | Flutter, Dart, compiler design, cryptography |
 
 <div align="center">
-
-<img src="https://skillicons.dev/icons?i=cpp,java,python,mysql,react,ts,tailwind,postgres,supabase,fastapi,flutter,dart,docker,githubactions,vercel,netlify,github,git,vscode&theme=dark" />
-
+<img src="https://skillicons.dev/icons?i=cpp,java,python,react,ts,tailwind,postgres,supabase,fastapi,flutter,dart,docker,githubactions,git&amp;theme=dark&amp;perline=7" alt="Technology icons" />
 </div>
 
-**Applied ML & data:** Python · scikit-learn · FastAPI · Streamlit · Whisper
-
-**Mobile & delivery:** Flutter · Dart · Docker · GitHub Actions · Render
-
-**Systems interests:** Compiler design · Cryptography · Software defect prediction
-
-**Strong subjects:** Data Structures & Algorithms · OOP · DBMS · Computer Networks · Operating Systems · Software Engineering
+**Foundations:** DSA · OOP · DBMS · Computer Networks · Operating Systems · Software Engineering
 
 ---
 
-## 🗡️ &nbsp;Conquests (Engineering Portfolio)
+## 🗡️ III · The Conquests — Featured Engineering Projects
 
-### Public projects — explore the code
+<table>
+<tr><td width="50%" valign="top"><h3>🐉 CryptoLang</h3><p><code>Compiler design · Python · Cryptography</code></p><p>A domain-specific language and compiler workbench for cryptographic operations.</p><a href="https://github.com/Abhilashchary/CryptoLang"><b>Explore repository ↗</b></a></td><td width="50%" valign="top"><h3>🐺 AlgoMind</h3><p><code>React · TypeScript · AI</code></p><p>Structured DSA practice, progress tracking and AI-assisted code review.</p><a href="https://github.com/Abhilashchary/algomind"><b>Explore repository ↗</b></a> · <a href="https://algomind.lovable.app/">Live demo ↗</a></td></tr>
+<tr><td width="50%" valign="top"><h3>🔥 HyperWeb AI</h3><p><code>Gemini · React · Monaco</code></p><p>Prompt-to-code generation with live preview and responsive testing.</p><a href="https://github.com/Abhilashchary/hyperweb-ai-studio"><b>Explore repository ↗</b></a></td><td width="50%" valign="top"><h3>🦁 Hybrid Defect Prediction</h3><p><code>Random Forest · PSO</code></p><p>Academic ML research on defect-prone software modules.</p><a href="https://github.com/Abhilashchary/Hybrid-Defect-Prediction"><b>Explore repository ↗</b></a></td></tr>
+<tr><td width="50%" valign="top"><h3>🦅 Student Dropout Predictor</h3><p><code>Python · FastAPI · Streamlit</code></p><p>Risk prediction proof of concept using synthetic data.</p><a href="https://github.com/Abhilashchary/AI-ML-DROPOUT_PREDICTOR-ORG"><b>Explore repository ↗</b></a></td><td width="50%" valign="top"><h3>🛡️ ResolGate</h3><p><code>File management · AI</code></p><p>File sharing, moderation and approval workflows.</p><a href="https://github.com/Abhilashchary/code-resol-vault"><b>Explore repository ↗</b></a></td></tr>
+<tr><td width="50%" valign="top"><h3>⚒️ DevOps Daily</h3><p><code>Docker · GitHub Actions</code></p><p>Automated container build and deployment demonstration.</p><a href="https://github.com/Abhilashchary/DEVOPS-DAILY"><b>Explore repository ↗</b></a></td><td width="50%" valign="top"><h3>⚡ Type Master</h3><p><code>Flutter · Dart</code></p><p>Typing speed and accuracy testing.</p><a href="https://github.com/Abhilashchary/type-master-flutter"><b>Explore repository ↗</b></a> · <a href="https://abhilashchary.github.io/resol-typer/">Live demo ↗</a></td></tr>
+</table>
 
-| Project | Engineering focus | Highlights |
-|:--|:--|:--|
-| [**CryptoLang**](https://github.com/Abhilashchary/CryptoLang) | Python, compilers, cryptography | Academic domain-specific language and compiler workbench for cryptographic operations. |
-| [**AlgoMind**](https://github.com/Abhilashchary/algomind) · [Demo](https://algomind.lovable.app/) | React, TypeScript, AI | Structured DSA practice, progress tracking and AI-assisted code analysis. |
-| [**HyperWeb AI**](https://github.com/Abhilashchary/hyperweb-ai-studio) | Gemini, React, Monaco | Prompt-to-code generation, live preview and responsive testing. |
-| [**Hybrid Defect Prediction**](https://github.com/Abhilashchary/Hybrid-Defect-Prediction) | Random Forest, particle swarm optimization | Academic ML project for identifying defect-prone software modules. |
-| [**Student Dropout Predictor**](https://github.com/Abhilashchary/AI-ML-DROPOUT_PREDICTOR-ORG) | Python, FastAPI, Streamlit | ML inference API and risk dashboard; proof of concept using synthetic, heuristic-labeled data. |
-| [**ResolGate**](https://github.com/Abhilashchary/code-resol-vault) | File management, AI moderation | File organization, sharing and approval workflows. |
-| [**DevOps Daily**](https://github.com/Abhilashchary/DEVOPS-DAILY) | Docker, GitHub Actions | Demonstration of automated container builds and deployment. |
-| [**Type Master**](https://github.com/Abhilashchary/type-master-flutter) · [Demo](https://abhilashchary.github.io/resol-typer/) | Flutter, Dart | Typing speed and accuracy testing. |
+<details>
+<summary><b>📜 The Royal Archives — more public projects</b></summary>
 
-### More public work
+
 
 - **Full-stack:** [Blog Platform](https://github.com/Abhilashchary/BLOG_PLATFORM), [FoodDash](https://github.com/Abhilashchary/quick-bite-hub)
 - **AI & data:** [Transcription Data Ingestion](https://github.com/Abhilashchary/transcription-data-ingestion), [Image Forgery Detection](https://github.com/Abhilashchary/forgery-detector-ss), [Dropout Dashboard](https://github.com/Abhilashchary/AI_BASED_DROP_OUT_PREDICTION_TOOL), [AroMi](https://github.com/Abhilashchary/aromi-wellness-companion)
 - **Programming foundations:** [Java Billing System](https://github.com/Abhilashchary/supermarketbillingsystem), [Java Online Auction](https://github.com/Abhilashchary/ONLINEAUCTION-MINI-PROJECT-IN-JAVA), [Python Memory Game](https://github.com/Abhilashchary/matchmaker-game)
 
-### Private work — selected previously shared project summaries
+</details>
+
+### 🔒 Beyond the Wall · Private work
 
 - **Karmik Pro:** Hyperlocal gig marketplace and B.Tech major project.
 - **Virat ERP:** Inventory and billing application.
@@ -86,45 +75,44 @@ Source code for private projects is not publicly available. Additional private w
 
 ---
 
-## 🏆 &nbsp;Battle Record (Achievements)
 
-- 🥇 **Best Project Award** — TIP Expo 2025 (CMRTC)
-- 📜 **Best Paper Award** — Cima 2026
-- 💎 **Smart Interviews Diamond** — Global Rank 1041
-- ⚡ **LeetCode 1863** (Top 5.93%, previously reported) &nbsp;·&nbsp; **CodeChef 1656**
-- 🛡️ **Winner of 10+** intra-college competitions
-- 🏰 Organized *Code to Cloud AI Edition* with **GDG Hyderabad**, plus hackathons; Executive Team member in college tech clubs
+## 🏆 IV · The Battle Record
+
+| Distinction | Achievement |
+|:--|:--|
+| 🥇 Best Project Award | TIP Expo 2025 · CMRTC |
+| 📜 Best Paper Award | Cima 2026 |
+| 💎 Smart Interviews Diamond | Global rank 1041 |
+| ⚔️ Competitive programming | LeetCode 1863 (top 5.93%) · CodeChef 1656 |
+| 🛡️ Competitions | Winner of 10+ intra-college competitions |
+| 👑 Leadership | Founder & team lead, Code Resol; organized Code to Cloud AI Edition with GDG Hyderabad |
+
+<sub>Ratings and ranks are previously reported milestones, not live rankings.</sub>
 
 ---
 
-## 📊 &nbsp;The Maester's Ledger (Stats)
+## 📊 V · The Maester's Ledger
 
 <div align="center">
 
-<br/>
+<a href="https://github.com/Abhilashchary"><img src="https://streak-stats.demolab.com?user=Abhilashchary&amp;hide_border=true&amp;background=0d1117&amp;stroke=5c0a0a&amp;ring=c9a227&amp;fire=c9a227&amp;currStreakLabel=c9a227&amp;sideLabels=f5deb3&amp;currStreakNum=f5deb3&amp;sideNums=f5deb3&amp;dates=8b949e" alt="GitHub contribution streak (external service)" /></a>
 
-<img src="https://streak-stats.demolab.com?user=Abhilashchary&hide_border=true&background=0d1117&stroke=5c0a0a&ring=c9a227&fire=8b0000&currStreakLabel=c9a227&sideLabels=f5deb3&currStreakNum=f5deb3&sideNums=f5deb3&dates=8b949e" />
-
-<br/>
-
-[View contribution activity](https://github.com/Abhilashchary)
+[View native GitHub contribution activity](https://github.com/Abhilashchary) · [Browse public repositories](https://github.com/Abhilashchary?tab=repositories)
 
 </div>
 
 ---
 
-## 🐦‍⬛ &nbsp;Send a Raven (Contact)
+## 🐦‍⬛ VI · Send a Raven
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-The_Throne_Room-5c0a0a?style=for-the-badge&logo=googlechrome&logoColor=c9a227&labelColor=0d1117)](https://abhilashchary.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-coderesol-5c0a0a?style=for-the-badge&logo=linkedin&logoColor=c9a227&labelColor=0d1117)](https://linkedin.com/in/coderesol/)
-[![Email](https://img.shields.io/badge/Email-Send_a_Raven-5c0a0a?style=for-the-badge&logo=gmail&logoColor=c9a227&labelColor=0d1117)](mailto:vadlaabhilashchary3333@gmail.com)
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-THRONE_ROOM-C9A227?style=for-the-badge&logo=googlechrome&labelColor=161016)](https://abhilashchary.github.io/portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CODE_RESOL-781F2B?style=for-the-badge&logo=linkedin&labelColor=161016)](https://linkedin.com/in/coderesol/)
+[![Email](https://img.shields.io/badge/EMAIL-SEND_A_RAVEN-C9A227?style=for-the-badge&logo=gmail&labelColor=161016)](mailto:vadlaabhilashchary3333@gmail.com)
 
-<br/>
+**Winter is coming. So is my next deploy.**
 
-*"When you play the game of commits, you merge or you revert."*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:c9a227,50:5c0a0a,100:0d1117&height=120&section=footer" width="100%"/>
+⚔️ ━━━━━━━━━━━ 👑 ━━━━━━━━━━━ ⚔️
 
 </div>
