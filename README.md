@@ -4,6 +4,8 @@
 
 ### ⚔️ A COMMIT ALWAYS PAYS ITS DEBTS ⚔️
 
+[Explore Portfolio V4 — live project interfaces, engineering case studies and adaptive light/dark themes](https://abhilashchary.github.io/portfolio/)
+
 [![Portfolio](https://img.shields.io/badge/Portfolio-C9A227?style=for-the-badge&logo=googlechrome&logoColor=101016)](https://abhilashchary.github.io/portfolio/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-781F2B?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/coderesol/) [![Repositories](https://img.shields.io/badge/Repositories-24232B?style=for-the-badge&logo=github&logoColor=E6C77C)](https://github.com/Abhilashchary?tab=repositories) [![Email](https://img.shields.io/badge/Email-C9A227?style=for-the-badge&logo=gmail&logoColor=101016)](mailto:vadlaabhilashchary3333@gmail.com)
 
 ![House](https://img.shields.io/badge/HOUSE-CODE_RESOL-C9A227?style=for-the-badge&labelColor=161016)
