@@ -269,5 +269,13 @@ I turn requirements into working MVPs, practice competitive programming and orga
 <!-- SYNC:START -->
 ### ⚔ Scheduled statistics
 
-Awaiting first synchronization. Existing milestones are manually recorded.
+| Platform | Value | Source status |
+|:--|:--|:--|
+| GitHub public repositories | 36 | synced · 2026-12-02T07:37:23+00:00 |
+| LeetCode | 1863 · top 6.03% | synced · 2026-12-02T07:37:23+00:00 |
+| Codeforces | 918 | synced · 2026-12-02T07:37:23+00:00 |
+| CodeChef | 1656 | manual · not yet synchronized |
+| Smart Interviews | 486 · score 85240 | manual · not yet synchronized |
+
+Private repository count remains a manually recorded snapshot.
 <!-- SYNC:END -->
