@@ -14,6 +14,16 @@
 
 ---
 
+<div align="center">
+
+| ⚔️ Total repositories | 🏰 Public | 🔒 Private |
+|:---:|:---:|:---:|
+| **47** | **36** | **11** |
+
+<sub>Repository inventory snapshot · December 2026 · includes learning and empty repositories</sub>
+
+</div>
+
 ## 🏰 I · The Lord of the Realm
 
 **Abhilash Chary Vadla** — Computer Science undergraduate at CMR Technical Campus, founder & team lead of **Code Resol**, and a builder of full-stack applications, AI-assisted tools and applied ML prototypes.
@@ -54,29 +64,43 @@ I turn requirements into working MVPs, practice competitive programming and orga
 </table>
 
 <details>
-<summary><b>📜 The Royal Archives — more public projects</b></summary>
+<summary><b>📜 The Royal Archives — all 36 public repositories</b></summary>
 
-
-
-- **Full-stack:** [Blog Platform](https://github.com/Abhilashchary/BLOG_PLATFORM), [FoodDash](https://github.com/Abhilashchary/quick-bite-hub)
-- **AI & data:** [Transcription Data Ingestion](https://github.com/Abhilashchary/transcription-data-ingestion), [Image Forgery Detection](https://github.com/Abhilashchary/forgery-detector-ss), [Dropout Dashboard](https://github.com/Abhilashchary/AI_BASED_DROP_OUT_PREDICTION_TOOL), [AroMi](https://github.com/Abhilashchary/aromi-wellness-companion)
-- **Programming foundations:** [Java Billing System](https://github.com/Abhilashchary/supermarketbillingsystem), [Java Online Auction](https://github.com/Abhilashchary/ONLINEAUCTION-MINI-PROJECT-IN-JAVA), [Python Memory Game](https://github.com/Abhilashchary/matchmaker-game)
+| Realm | Repositories |
+|:--|:--|
+| 🐉 AI, ML & data | [AI-ML-DROPOUT_PREDICTOR-ORG](https://github.com/Abhilashchary/AI-ML-DROPOUT_PREDICTOR-ORG) · [AI_BASED_DROP_OUT_PREDICTION_TOOL](https://github.com/Abhilashchary/AI_BASED_DROP_OUT_PREDICTION_TOOL) · [Hybrid-Defect-Prediction](https://github.com/Abhilashchary/Hybrid-Defect-Prediction) · [algomind](https://github.com/Abhilashchary/algomind) · [hyperweb-ai-studio](https://github.com/Abhilashchary/hyperweb-ai-studio) · [aromi-wellness-companion](https://github.com/Abhilashchary/aromi-wellness-companion) · [speech-to-text](https://github.com/Abhilashchary/speech-to-text) · [transcription-data-ingestion](https://github.com/Abhilashchary/transcription-data-ingestion) · [Forgery-detector](https://github.com/Abhilashchary/Forgery-detector) · [forgery-detector-ss](https://github.com/Abhilashchary/forgery-detector-ss) |
+| 🦁 Web & product engineering | [BLOG_PLATFORM](https://github.com/Abhilashchary/BLOG_PLATFORM) · [quick-bite-hub](https://github.com/Abhilashchary/quick-bite-hub) · [news-app](https://github.com/Abhilashchary/news-app) · [chatbot_php_dictionary](https://github.com/Abhilashchary/chatbot_php_dictionary) · [portfolio](https://github.com/Abhilashchary/portfolio) · [battery-beast](https://github.com/Abhilashchary/battery-beast) · [web-currency-converter](https://github.com/Abhilashchary/web-currency-converter) · [silver-jubilee-invitation](https://github.com/Abhilashchary/silver-jubilee-invitation) · [BIRTHDAY-TEMPLATE](https://github.com/Abhilashchary/BIRTHDAY-TEMPLATE) |
+| 🦅 Systems, mobile & delivery | [CryptoLang](https://github.com/Abhilashchary/CryptoLang) · [code-resol-vault](https://github.com/Abhilashchary/code-resol-vault) · [DEVOPS-DAILY](https://github.com/Abhilashchary/DEVOPS-DAILY) · [ip_geo_explorer](https://github.com/Abhilashchary/ip_geo_explorer) · [type-master-flutter](https://github.com/Abhilashchary/type-master-flutter) · [resol-typer](https://github.com/Abhilashchary/resol-typer) |
+| 🐺 Programming foundations | [DS-mini-project-undo-redo-](https://github.com/Abhilashchary/DS-mini-project-undo-redo-) · [supermarketbillingsystem](https://github.com/Abhilashchary/supermarketbillingsystem) · [matchmaker-game](https://github.com/Abhilashchary/matchmaker-game) · [currency-converter](https://github.com/Abhilashchary/currency-converter) · [ONLINEAUCTION-MINI-PROJECT-IN-JAVA](https://github.com/Abhilashchary/ONLINEAUCTION-MINI-PROJECT-IN-JAVA) |
+| 📜 Academic, profile & other repositories | [RTRP-CMRTC](https://github.com/Abhilashchary/RTRP-CMRTC) · [KESH](https://github.com/Abhilashchary/KESH) · [communicationskills](https://github.com/Abhilashchary/communicationskills) · [RESUME](https://github.com/Abhilashchary/RESUME) · [OIB-SI](https://github.com/Abhilashchary/OIB-SI) · [Abhilashchary](https://github.com/Abhilashchary/Abhilashchary) |
 
 </details>
 
-### 🔒 Beyond the Wall · Private work
+### 🔒 IV · Beyond the Wall — Private Portfolio
 
-- **Karmik Pro:** Hyperlocal gig marketplace and B.Tech major project.
-- **Virat ERP:** Inventory and billing application.
+Selected project summaries and anonymized descriptions of private work. Source code and private links are intentionally withheld.
 
-Source code for private projects is not publicly available. Additional private work is intentionally omitted.
+| Project / area | Portfolio overview |
+|:--|:--|
+| Karmik Pro | Hyperlocal gig marketplace |
+| Virat ERP | Inventory and billing application (previously documented) |
+| Resume screening | AI-assisted resume and job-description matching prototype |
+| DSA learning | Companion project for algorithm practice |
+| Community web project | Private web application; personal content omitted |
+| Secure Connect | Private web application; scope not independently verified |
+| AI writing project | Repository title suggests a writing tool; scope unverified |
+| Evidence management MVP | Repository title suggests an evidence management prototype; scope unverified |
+| Billing software | Repository title suggests a billing application; scope unverified |
+| Image steganography | Repository title suggests an image security experiment; scope unverified |
+| Desktop tutorial | Empty repository at time of review; no implementation claimed |
+
+<sub>Some private repositories lack usable documentation; title-based descriptions are explicitly marked unverified. No production readiness or security guarantees are implied.</sub>
 
 [Explore public repositories](https://github.com/Abhilashchary?tab=repositories)
 
 ---
 
-
-## 🏆 IV · The Battle Record
+## 🏆 V · The Battle Record
 
 | Distinction | Achievement |
 |:--|:--|
@@ -91,7 +115,7 @@ Source code for private projects is not publicly available. Additional private w
 
 ---
 
-## 📊 V · The Maester's Ledger
+## 📊 VI · The Maester's Ledger
 
 <div align="center">
 
@@ -103,7 +127,7 @@ Source code for private projects is not publicly available. Additional private w
 
 ---
 
-## 🐦‍⬛ VI · Send a Raven
+## 🐦‍⬛ VII · Send a Raven
 
 <div align="center">
 
