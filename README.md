@@ -58,7 +58,21 @@ I turn requirements into working MVPs, practice competitive programming and orga
 
 > The projects below are selected for **implementation depth and breadth**, not just their names or résumé descriptions. Public projects link to source; private projects are described through high-level, non-sensitive engineering capabilities.
 
+### 🎓 CMRTC CSE-E — Digital Memory Scrapbook
+
+<img src="./assets/spotlight-8.svg" width="100%" alt="Illustrative scrapbook interface without personal photos" />
+
+**Private source · Interactive class memory scrapbook for the 2023–2027 cohort**
+
+React 19 · TypeScript · Firebase Firestore · Tailwind CSS · Canvas
+
+Photo scrapbook, auto-scrolling reel, appreciation interactions, guestbook, image compression and moderation workflows with real-time synchronization. No personal class records reproduced here.
+
+[**Open live application ↗**](https://cmrtc-csee.vercel.app/)
+
 ### 🦁 THE IRON THRONE · VIRAT ERP — Workforce & Contractor Operations
+
+[**Open live application ↗**](https://virat-erp.vercel.app/)
 
 <img src="./assets/spotlight-1.svg" width="100%" alt="" />
 
@@ -134,6 +148,8 @@ React · TypeScript · Supabase · PostgreSQL · Tailwind CSS · React Query
 
 ### 🐉 CRYPTOLANG — Cryptography DSL & Compiler
 
+[**Open live application ↗**](https://cryptolang.vercel.app/)
+
 <img src="./assets/spotlight-4.svg" width="100%" alt="" />
 
 **Public source · Compiler design + application security**
@@ -166,6 +182,8 @@ React · TypeScript · Supabase · PostgreSQL · Tailwind CSS · React Query
 
 ### 🛡️ SECURE IMAGE STEGANOGRAPHY — Encrypted Data Hiding
 
+[**Open live application ↗**](https://sis-arun.vercel.app/)
+
 <img src="./assets/spotlight-6.svg" width="100%" alt="" />
 
 **Private source · Browser-side security prototype**
@@ -180,7 +198,13 @@ React · TypeScript · Supabase · PostgreSQL · Tailwind CSS · React Query
 
 ### 🌐 Live applications
 
-- [RESOL GATE — open application ↗](https://resolgate.vercel.app/)
+- [CMRTC CSE-E — open application ↗](https://cmrtc-csee.vercel.app/)
+- [Virat ERP — open application ↗](https://virat-erp.vercel.app/)
+- [Resol Gate — open application ↗](https://resolgate.vercel.app/)
+- [CryptoLang — open application ↗](https://cryptolang.vercel.app/)
+- [Secure Image Steganography — open application ↗](https://sis-arun.vercel.app/)
+- [Work Tracker Hub — open application ↗](https://work-tracker-hub.vercel.app/)
+- [HyperWeb AI — open application ↗](https://hyperwebai.vercel.app/)
 - [Karmik Pro — open application ↗](https://karmik-pro.vercel.app/dashboard)
 - [AlgoMind — open application ↗](https://algomind.lovable.app/)
 - [Resol Typer — open application ↗](https://abhilashchary.github.io/resol-typer/)
@@ -195,7 +219,6 @@ React · TypeScript · Supabase · PostgreSQL · Tailwind CSS · React Query
 | [**AlgoMind**](https://github.com/Abhilashchary/algomind) · Public | DSA tutor with code analysis, learning workflows and Supabase edge functions |
 | [**HyperWeb AI**](https://github.com/Abhilashchary/hyperweb-ai-studio) · Public | Prompt-to-code generator, Monaco editing, preview, undo/redo and downloadable output |
 | [**Hybrid Defect Prediction**](https://github.com/Abhilashchary/Hybrid-Defect-Prediction) · Public | Random Forest with particle swarm optimization for feature selection |
-| [**ResolGate**](https://github.com/Abhilashchary/code-resol-vault) · Public | File sharing, admin approvals, moderation and expiring links |
 | [**AroMi**](https://github.com/Abhilashchary/aromi-wellness-companion) · Public | AI-supported workout, meal-planning, food analysis and coaching interfaces |
 | [**DevOps Daily**](https://github.com/Abhilashchary/DEVOPS-DAILY) · Public | Docker-based builds and GitHub Actions deployment workflow |
 
@@ -208,7 +231,7 @@ React · TypeScript · Supabase · PostgreSQL · Tailwind CSS · React Query
 <table>
 <tr><td width="50%" valign="top"><h3>🐉 CryptoLang</h3><p><code>Compiler design · Python · Cryptography</code></p><p>A domain-specific language and compiler workbench for cryptographic operations.</p><a href="https://github.com/Abhilashchary/CryptoLang"><b>Explore repository ↗</b></a></td><td width="50%" valign="top"><h3>🐺 AlgoMind</h3><p><code>React · TypeScript · AI</code></p><p>Structured DSA practice, progress tracking and AI-assisted code review.</p><a href="https://github.com/Abhilashchary/algomind"><b>Explore repository ↗</b></a> · <a href="https://algomind.lovable.app/">Live demo ↗</a></td></tr>
 <tr><td width="50%" valign="top"><h3>🔥 HyperWeb AI</h3><p><code>Gemini · React · Monaco</code></p><p>Prompt-to-code generation with live preview and responsive testing.</p><a href="https://github.com/Abhilashchary/hyperweb-ai-studio"><b>Explore repository ↗</b></a></td><td width="50%" valign="top"><h3>🦁 Hybrid Defect Prediction</h3><p><code>Random Forest · PSO</code></p><p>Academic ML research on defect-prone software modules.</p><a href="https://github.com/Abhilashchary/Hybrid-Defect-Prediction"><b>Explore repository ↗</b></a></td></tr>
-<tr><td width="50%" valign="top"><h3>🦅 Student Dropout Predictor</h3><p><code>Python · FastAPI · Streamlit</code></p><p>Risk prediction proof of concept using synthetic data.</p><a href="https://github.com/Abhilashchary/AI-ML-DROPOUT_PREDICTOR-ORG"><b>Explore repository ↗</b></a></td><td width="50%" valign="top"><h3>🛡️ ResolGate</h3><p><code>File management · AI</code></p><p>File sharing, moderation and approval workflows.</p><a href="https://github.com/Abhilashchary/code-resol-vault"><b>Explore repository ↗</b></a></td></tr>
+<tr><td width="50%" valign="top"><h3>🦅 Student Dropout Predictor</h3><p><code>Python · FastAPI · Streamlit</code></p><p>Risk prediction proof of concept using synthetic data.</p><a href="https://github.com/Abhilashchary/AI-ML-DROPOUT_PREDICTOR-ORG"><b>Explore repository ↗</b></a></td><td width="50%" valign="top"><h3>🌐 Work Tracker Hub</h3><p>Role-specific operations workflows.</p><a href="https://work-tracker-hub.vercel.app/">Open live application ↗</a></td></tr>
 <tr><td width="50%" valign="top"><h3>⚒️ DevOps Daily</h3><p><code>Docker · GitHub Actions</code></p><p>Automated container build and deployment demonstration.</p><a href="https://github.com/Abhilashchary/DEVOPS-DAILY"><b>Explore repository ↗</b></a></td><td width="50%" valign="top"><h3>⚡ Type Master</h3><p><code>Flutter · Dart</code></p><p>Typing speed and accuracy testing.</p><a href="https://github.com/Abhilashchary/type-master-flutter"><b>Explore repository ↗</b></a> · <a href="https://abhilashchary.github.io/resol-typer/">Live demo ↗</a></td></tr>
 </table>
 
