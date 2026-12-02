@@ -26,24 +26,6 @@
 
 </div>
 
-## ⚔️ Enter the Realm — Live Project Showcase
-
-Explore the deployed applications directly, or visit the [interactive portfolio](https://abhilashchary.github.io/portfolio/#projects) for embedded previews and engineering details.
-
-| Project | Visibility | Live preview | Source code |
-|:--|:--:|:--:|:--:|
-| 🎓 **CMRTC CSE-E** | Private | [▶ Launch](https://cmrtc-csee.vercel.app/) | Private |
-| Virat ERP | Private | [▶ Launch](https://virat-erp.vercel.app/) | Private |
-| Resol Gate | Public | [▶ Launch](https://resolgate.vercel.app/) | [GitHub ↗](https://github.com/Abhilashchary/code-resol-vault) |
-| Karmik Pro | Private | [▶ Launch](https://karmik-pro.vercel.app/dashboard) | Private |
-| Virat Billing Software | Private | — | Private |
-| CryptoLang | Public | [▶ Launch](https://cryptolang.vercel.app/) | [GitHub ↗](https://github.com/Abhilashchary/CryptoLang) |
-| Resol Typer | Public | [▶ Launch](https://abhilashchary.github.io/resol-typer/) | [GitHub ↗](https://github.com/Abhilashchary/resol-typer) |
-| HyperWeb AI | Public | [▶ Launch](https://hyperwebai.vercel.app/) | [GitHub ↗](https://github.com/Abhilashchary/hyperweb-ai-studio) |
-| Secure Image Steganography | Private | [▶ Launch](https://sis-arun.vercel.app/) | Private |
-| Work Tracker Hub | Private | [▶ Launch](https://work-tracker-hub.vercel.app/) | Private |
-| AlgoMind | Public | [▶ Launch](https://algomind.lovable.app/) | [GitHub ↗](https://github.com/Abhilashchary/algomind) |
-
 <img src="./assets/realm-divider.svg" width="100%" alt="" />
 
 ## 🏰 I · The Lord of the Realm
@@ -81,6 +63,8 @@ I turn requirements into working MVPs, practice competitive programming and orga
 > The projects below are selected for **implementation depth and breadth**, not just their names or résumé descriptions. Public projects link to source; private projects are described through high-level, non-sensitive engineering capabilities.
 
 ### 🎓 CMRTC CSE-E — Digital Memory Scrapbook
+
+[![Live preview](https://img.shields.io/badge/LIVE_PREVIEW-C9A227?style=for-the-badge&logo=vercel&logoColor=101016)](https://cmrtc-csee.vercel.app/)
 
 <img src="./assets/spotlight-8.svg" width="100%" alt="Illustrative scrapbook interface without personal photos" />
 
@@ -219,6 +203,24 @@ Prompt-to-code generation, Monaco editing, live preview, undo/redo and downloada
 
 **Engineering signal:** Byte-level manipulation, cryptographic API integration and browser image processing. *A prototype, not a professionally audited security product.*
 
+### ⚔️ Enter the Realm — Live Project Showcase
+
+Explore the deployed applications directly, or visit the [interactive portfolio](https://abhilashchary.github.io/portfolio/#projects) for embedded previews and engineering details.
+
+| Project | Visibility | Live preview | Source code |
+|:--|:--:|:--:|:--:|
+| 🎓 **CMRTC CSE-E** | Private | [▶ Launch](https://cmrtc-csee.vercel.app/) | Private |
+| Virat ERP | Private | [▶ Launch](https://virat-erp.vercel.app/) | Private |
+| Resol Gate | Public | [▶ Launch](https://resolgate.vercel.app/) | [GitHub ↗](https://github.com/Abhilashchary/code-resol-vault) |
+| Karmik Pro | Private | [▶ Launch](https://karmik-pro.vercel.app/dashboard) | Private |
+| Virat Billing Software | Private | — | Private |
+| CryptoLang | Public | [▶ Launch](https://cryptolang.vercel.app/) | [GitHub ↗](https://github.com/Abhilashchary/CryptoLang) |
+| Resol Typer | Public | [▶ Launch](https://abhilashchary.github.io/resol-typer/) | [GitHub ↗](https://github.com/Abhilashchary/resol-typer) |
+| HyperWeb AI | Public | [▶ Launch](https://hyperwebai.vercel.app/) | [GitHub ↗](https://github.com/Abhilashchary/hyperweb-ai-studio) |
+| Secure Image Steganography | Private | [▶ Launch](https://sis-arun.vercel.app/) | Private |
+| Work Tracker Hub | Private | [▶ Launch](https://work-tracker-hub.vercel.app/) | Private |
+| AlgoMind | Public | [▶ Launch](https://algomind.lovable.app/) | [GitHub ↗](https://github.com/Abhilashchary/algomind) |
+
 ### 🏰 Other notable engineering work
 
 **ResumeML** · Private applied NLP prototype: PDF/DOCX/TXT extraction, TF-IDF, cosine similarity and AI-assisted summaries.
@@ -237,7 +239,14 @@ Prompt-to-code generation, Monaco editing, live preview, undo/redo and downloada
 
 <img src="./assets/realm-divider.svg" width="100%" alt="" />
 
-## 🗡️ IV · The Conquests — Public Code Archive
+## 🗡️ IV · The Conquests — Engineering Gallery
+
+<table>
+<tr><td width="50%" valign="top"><h3>🐉 CryptoLang</h3><p><code>Compiler design · Python · Cryptography</code></p><p>A domain-specific language and compiler workbench for cryptographic operations.</p><a href="https://github.com/Abhilashchary/CryptoLang"><b>Explore repository ↗</b></a> · <a href="https://cryptolang.vercel.app/">Live preview ↗</a></td><td width="50%" valign="top"><h3>🐺 AlgoMind</h3><p><code>React · TypeScript · AI</code></p><p>Structured DSA practice, progress tracking and AI-assisted code review.</p><a href="https://github.com/Abhilashchary/algomind"><b>Explore repository ↗</b></a> · <a href="https://algomind.lovable.app/">Live demo ↗</a></td></tr>
+<tr><td width="50%" valign="top"><h3>🔥 HyperWeb AI</h3><p><code>Gemini · React · Monaco</code></p><p>Prompt-to-code generation with live preview and responsive testing.</p><a href="https://github.com/Abhilashchary/hyperweb-ai-studio"><b>Explore repository ↗</b></a> · <a href="https://hyperwebai.vercel.app/">Live preview ↗</a></td><td width="50%" valign="top"><h3>🦁 Hybrid Defect Prediction</h3><p><code>Random Forest · PSO</code></p><p>Academic ML research on defect-prone software modules.</p><a href="https://github.com/Abhilashchary/Hybrid-Defect-Prediction"><b>Explore repository ↗</b></a></td></tr>
+<tr><td width="50%" valign="top"><h3>🦅 Student Dropout Predictor</h3><p><code>Python · FastAPI · Streamlit</code></p><p>Risk prediction proof of concept using synthetic data.</p><a href="https://github.com/Abhilashchary/AI-ML-DROPOUT_PREDICTOR-ORG"><b>Explore repository ↗</b></a></td><td width="50%" valign="top"><h3>🌐 Work Tracker Hub · Private</h3><p>Role-specific operations workflows.</p><a href="https://work-tracker-hub.vercel.app/">Open live application ↗</a></td></tr>
+<tr><td width="50%" valign="top"><h3>⚒️ DevOps Daily</h3><p><code>Docker · GitHub Actions</code></p><p>Automated container build and deployment demonstration.</p><a href="https://github.com/Abhilashchary/DEVOPS-DAILY"><b>Explore repository ↗</b></a></td><td width="50%" valign="top"><h3>⚡ Type Master</h3><p><code>Flutter · Dart</code></p><p>Typing speed and accuracy testing.</p><a href="https://github.com/Abhilashchary/type-master-flutter"><b>Explore repository ↗</b></a></td></tr>
+</table>
 
 
 
