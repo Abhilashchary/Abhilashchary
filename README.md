@@ -229,7 +229,7 @@ I turn requirements into working MVPs, practice competitive programming and orga
 |:--|:--|
 | 🥇 Best Project Award | TIP Expo 2025 · CMRTC |
 | 📜 Best Paper Award | Cima 2026 |
-| 💎 Smart Interviews Diamond | Global rank 1041 |
+| 💎 Smart Interviews Diamond | Global rank 486 · Score 85,240 |
 | ⚔️ Competitive programming | LeetCode 1863 (top 5.93%) · CodeChef 1656 |
 | 🛡️ Competitions | Winner of 10+ intra-college competitions |
 | 📚 SAP Learning | Learning Basic ABAP Programming (Beginner Level) · June 2026 |
@@ -264,3 +264,10 @@ I turn requirements into working MVPs, practice competitive programming and orga
 ⚔️ ━━━━━━━━━━━ 👑 ━━━━━━━━━━━ ⚔️
 
 </div>
+
+
+<!-- SYNC:START -->
+### ⚔ Scheduled statistics
+
+Awaiting first synchronization. Existing milestones are manually recorded.
+<!-- SYNC:END -->
