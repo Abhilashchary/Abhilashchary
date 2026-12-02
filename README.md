@@ -40,29 +40,49 @@ Computer Science undergraduate and founder of **Code Resol**, building full-stac
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,java,python,mysql,react,ts,tailwind,postgres,supabase,fastapi,docker,githubactions,vercel,netlify,github,git,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cpp,java,python,mysql,react,ts,tailwind,postgres,supabase,fastapi,flutter,dart,docker,githubactions,vercel,netlify,github,git,vscode&theme=dark" />
 
 </div>
 
-**Applied ML & delivery:** scikit-learn · FastAPI · Streamlit · Docker · GitHub Actions · Render
+**Applied ML & data:** Python · scikit-learn · FastAPI · Streamlit · Whisper
+
+**Mobile & delivery:** Flutter · Dart · Docker · GitHub Actions · Render
+
+**Systems interests:** Compiler design · Cryptography · Software defect prediction
 
 **Strong subjects:** Data Structures & Algorithms · OOP · DBMS · Computer Networks · Operating Systems · Software Engineering
 
 ---
 
-## 🗡️ &nbsp;Conquests (Featured Projects)
+## 🗡️ &nbsp;Conquests (Engineering Portfolio)
+
+### Public projects — explore the code
 
 | Project | Engineering focus | Highlights |
 |:--|:--|:--|
-| **[Karmik Pro](https://github.com/Abhilashchary/karmik-pro)** · [Demo](https://karmik-pro.vercel.app/dashboard) | React, TypeScript, Supabase, Leaflet | Hyperlocal gig marketplace with role-based access, geospatial discovery, real-time messaging and recommendations. B.Tech major project. |
-| **[Virat ERP](https://github.com/Abhilashchary/virat-erp)** | React, TypeScript, PostgreSQL, Supabase | Inventory and billing, stock validation, printable invoices and revenue dashboards. |
-| **[AlgoMind](https://github.com/Abhilashchary/algomind)** · [Demo](https://algomind.lovable.app/) | React, TypeScript, AI | Structured DSA practice, progress tracking and AI-assisted code and complexity analysis. |
-| **[HyperWeb AI](https://github.com/Abhilashchary/hyperweb-ai-studio)** | Gemini, React, Monaco, Supabase | Prompt-to-web-code generation, isolated live preview, responsive testing and ZIP export. |
-| **[ResolGate](https://github.com/Abhilashchary/code-resol-vault)** | AI moderation, file management | Hierarchical file sharing, admin approval workflows and expiring download links. |
-| **[Student Dropout Predictor](https://github.com/Abhilashchary/AI-ML-DROPOUT_PREDICTOR-ORG)** | Python, scikit-learn, FastAPI, Streamlit | Random forest inference API and risk dashboard; proof of concept using synthetic, heuristic-labeled data. |
-| **[DevOps Daily](https://github.com/Abhilashchary/DEVOPS-DAILY)** · [Demo](https://devops-daily.onrender.com) | Docker, GitHub Actions, Render | Containerized web application demonstrating automated build and deployment workflows. |
+| [**CryptoLang**](https://github.com/Abhilashchary/CryptoLang) | Python, compilers, cryptography | Academic domain-specific language and compiler workbench for cryptographic operations. |
+| [**AlgoMind**](https://github.com/Abhilashchary/algomind) · [Demo](https://algomind.lovable.app/) | React, TypeScript, AI | Structured DSA practice, progress tracking and AI-assisted code analysis. |
+| [**HyperWeb AI**](https://github.com/Abhilashchary/hyperweb-ai-studio) | Gemini, React, Monaco | Prompt-to-code generation, live preview and responsive testing. |
+| [**Hybrid Defect Prediction**](https://github.com/Abhilashchary/Hybrid-Defect-Prediction) | Random Forest, particle swarm optimization | Academic ML project for identifying defect-prone software modules. |
+| [**Student Dropout Predictor**](https://github.com/Abhilashchary/AI-ML-DROPOUT_PREDICTOR-ORG) | Python, FastAPI, Streamlit | ML inference API and risk dashboard; proof of concept using synthetic, heuristic-labeled data. |
+| [**ResolGate**](https://github.com/Abhilashchary/code-resol-vault) | File management, AI moderation | File organization, sharing and approval workflows. |
+| [**DevOps Daily**](https://github.com/Abhilashchary/DEVOPS-DAILY) | Docker, GitHub Actions | Demonstration of automated container builds and deployment. |
+| [**Type Master**](https://github.com/Abhilashchary/type-master-flutter) · [Demo](https://abhilashchary.github.io/resol-typer/) | Flutter, Dart | Typing speed and accuracy testing. |
 
-[Explore all repositories](https://github.com/Abhilashchary?tab=repositories)
+### More public work
+
+- **Full-stack:** [Blog Platform](https://github.com/Abhilashchary/BLOG_PLATFORM), [FoodDash](https://github.com/Abhilashchary/quick-bite-hub)
+- **AI & data:** [Transcription Data Ingestion](https://github.com/Abhilashchary/transcription-data-ingestion), [Image Forgery Detection](https://github.com/Abhilashchary/forgery-detector-ss), [Dropout Dashboard](https://github.com/Abhilashchary/AI_BASED_DROP_OUT_PREDICTION_TOOL), [AroMi](https://github.com/Abhilashchary/aromi-wellness-companion)
+- **Programming foundations:** [Java Billing System](https://github.com/Abhilashchary/supermarketbillingsystem), [Java Online Auction](https://github.com/Abhilashchary/ONLINEAUCTION-MINI-PROJECT-IN-JAVA), [Python Memory Game](https://github.com/Abhilashchary/matchmaker-game)
+
+### Private work — selected previously shared project summaries
+
+- **Karmik Pro:** Hyperlocal gig marketplace and B.Tech major project.
+- **Virat ERP:** Inventory and billing application.
+
+Source code for private projects is not publicly available. Additional private work is intentionally omitted.
+
+[Explore public repositories](https://github.com/Abhilashchary?tab=repositories)
 
 ---
 
