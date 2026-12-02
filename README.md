@@ -26,6 +26,26 @@
 
 </div>
 
+## ⚔️ Enter the Realm — Live Project Showcase
+
+Explore the deployed applications directly, or visit the [interactive portfolio](https://abhilashchary.github.io/portfolio/#projects) for embedded previews and engineering details.
+
+| Project | Visibility | Live preview | Source code |
+|:--|:--:|:--:|:--:|
+| 🎓 **CMRTC CSE-E** | Private | [▶ Launch](https://cmrtc-csee.vercel.app/) | Private |
+| Virat ERP | Private | [▶ Launch](https://virat-erp.vercel.app/) | Private |
+| Resol Gate | Public | [▶ Launch](https://resolgate.vercel.app/) | [GitHub ↗](https://github.com/Abhilashchary/code-resol-vault) |
+| Karmik Pro | Private | [▶ Launch](https://karmik-pro.vercel.app/dashboard) | Private |
+| Virat Billing Software | Private | — | Private |
+| CryptoLang | Public | [▶ Launch](https://cryptolang.vercel.app/) | [GitHub ↗](https://github.com/Abhilashchary/CryptoLang) |
+| Resol Typer | Public | [▶ Launch](https://abhilashchary.github.io/resol-typer/) | [GitHub ↗](https://github.com/Abhilashchary/resol-typer) |
+| HyperWeb AI | Public | [▶ Launch](https://hyperwebai.vercel.app/) | [GitHub ↗](https://github.com/Abhilashchary/hyperweb-ai-studio) |
+| Secure Image Steganography | Private | [▶ Launch](https://sis-arun.vercel.app/) | Private |
+| Work Tracker Hub | Private | [▶ Launch](https://work-tracker-hub.vercel.app/) | Private |
+| AlgoMind | Public | [▶ Launch](https://algomind.lovable.app/) | [GitHub ↗](https://github.com/Abhilashchary/algomind) |
+
+<img src="./assets/realm-divider.svg" width="100%" alt="" />
+
 ## 🏰 I · The Lord of the Realm
 
 **Abhilash Chary Vadla** — Computer Science undergraduate at CMR Technical Campus, founder & team lead of **Code Resol**, and a builder of full-stack applications, AI-assisted tools and applied ML prototypes.
@@ -199,30 +219,16 @@ Prompt-to-code generation, Monaco editing, live preview, undo/redo and downloada
 
 **Engineering signal:** Byte-level manipulation, cryptographic API integration and browser image processing. *A prototype, not a professionally audited security product.*
 
-### 🌐 Live applications
-
-- [CMRTC CSE-E — open application ↗](https://cmrtc-csee.vercel.app/)
-- [Virat ERP — open application ↗](https://virat-erp.vercel.app/)
-- [Resol Gate — open application ↗](https://resolgate.vercel.app/)
-- [CryptoLang — open application ↗](https://cryptolang.vercel.app/)
-- [Secure Image Steganography — open application ↗](https://sis-arun.vercel.app/)
-- [Work Tracker Hub — open application ↗](https://work-tracker-hub.vercel.app/)
-- [HyperWeb AI — open application ↗](https://hyperwebai.vercel.app/)
-- [Karmik Pro — open application ↗](https://karmik-pro.vercel.app/dashboard)
-- [AlgoMind — open application ↗](https://algomind.lovable.app/)
-- [Resol Typer — open application ↗](https://abhilashchary.github.io/resol-typer/)
-
 ### 🏰 Other notable engineering work
 
 **ResumeML** · Private applied NLP prototype: PDF/DOCX/TXT extraction, TF-IDF, cosine similarity and AI-assisted summaries.
 
 | Project | Evidence of depth |
 |:--|:--|
-| **Secure Connect Hub** · Private | Role-specific operations dashboards; drivers, coworkers, companies, vehicles, configurable forms and submissions; TanStack Start + Supabase |
+| **Work Tracker Hub (Secure Connect Hub)** · Private · [Live preview](https://work-tracker-hub.vercel.app/) | Role-specific operations dashboards; drivers, coworkers, companies, vehicles, configurable forms and submissions; TanStack Start + Supabase |
 | **Secure Evidence Management MVP** · Private | Academic evidence lifecycle, SHA-256 verification, local hash-linked ledger, chain-of-custody and audit reporting; **demo, not a production blockchain** |
 | **Enchanted Scribe** · Private | Immersive diary interaction, handwritten writing surface, transcription endpoints and original Web Audio ambience |
-| [**AlgoMind**](https://github.com/Abhilashchary/algomind) · Public | DSA tutor with code analysis, learning workflows and Supabase edge functions |
-| [**HyperWeb AI**](https://github.com/Abhilashchary/hyperweb-ai-studio) · Public | Prompt-to-code generator, Monaco editing, preview, undo/redo and downloadable output |
+| [**AlgoMind**](https://github.com/Abhilashchary/algomind) · Public · [Live preview](https://algomind.lovable.app/) | DSA tutor with code analysis, learning workflows and Supabase edge functions |
 | [**Hybrid Defect Prediction**](https://github.com/Abhilashchary/Hybrid-Defect-Prediction) · Public | Random Forest with particle swarm optimization for feature selection |
 | [**AroMi**](https://github.com/Abhilashchary/aromi-wellness-companion) · Public | AI-supported workout, meal-planning, food analysis and coaching interfaces |
 | [**DevOps Daily**](https://github.com/Abhilashchary/DEVOPS-DAILY) · Public | Docker-based builds and GitHub Actions deployment workflow |
@@ -231,14 +237,9 @@ Prompt-to-code generation, Monaco editing, live preview, undo/redo and downloada
 
 <img src="./assets/realm-divider.svg" width="100%" alt="" />
 
-## 🗡️ IV · The Conquests — Public Code Gallery
+## 🗡️ IV · The Conquests — Public Code Archive
 
-<table>
-<tr><td width="50%" valign="top"><h3>🐉 CryptoLang</h3><p><code>Compiler design · Python · Cryptography</code></p><p>A domain-specific language and compiler workbench for cryptographic operations.</p><a href="https://github.com/Abhilashchary/CryptoLang"><b>Explore repository ↗</b></a></td><td width="50%" valign="top"><h3>🐺 AlgoMind</h3><p><code>React · TypeScript · AI</code></p><p>Structured DSA practice, progress tracking and AI-assisted code review.</p><a href="https://github.com/Abhilashchary/algomind"><b>Explore repository ↗</b></a> · <a href="https://algomind.lovable.app/">Live demo ↗</a></td></tr>
-<tr><td width="50%" valign="top"><h3>🔥 HyperWeb AI</h3><p><code>Gemini · React · Monaco</code></p><p>Prompt-to-code generation with live preview and responsive testing.</p><a href="https://github.com/Abhilashchary/hyperweb-ai-studio"><b>Explore repository ↗</b></a></td><td width="50%" valign="top"><h3>🦁 Hybrid Defect Prediction</h3><p><code>Random Forest · PSO</code></p><p>Academic ML research on defect-prone software modules.</p><a href="https://github.com/Abhilashchary/Hybrid-Defect-Prediction"><b>Explore repository ↗</b></a></td></tr>
-<tr><td width="50%" valign="top"><h3>🦅 Student Dropout Predictor</h3><p><code>Python · FastAPI · Streamlit</code></p><p>Risk prediction proof of concept using synthetic data.</p><a href="https://github.com/Abhilashchary/AI-ML-DROPOUT_PREDICTOR-ORG"><b>Explore repository ↗</b></a></td><td width="50%" valign="top"><h3>🌐 Work Tracker Hub</h3><p>Role-specific operations workflows.</p><a href="https://work-tracker-hub.vercel.app/">Open live application ↗</a></td></tr>
-<tr><td width="50%" valign="top"><h3>⚒️ DevOps Daily</h3><p><code>Docker · GitHub Actions</code></p><p>Automated container build and deployment demonstration.</p><a href="https://github.com/Abhilashchary/DEVOPS-DAILY"><b>Explore repository ↗</b></a></td><td width="50%" valign="top"><h3>⚡ Type Master</h3><p><code>Flutter · Dart</code></p><p>Typing speed and accuracy testing.</p><a href="https://github.com/Abhilashchary/type-master-flutter"><b>Explore repository ↗</b></a> · <a href="https://abhilashchary.github.io/resol-typer/">Live demo ↗</a></td></tr>
-</table>
+
 
 <details>
 <summary><b>📜 The Royal Archives — all 36 public repositories</b></summary>
@@ -285,7 +286,7 @@ Prompt-to-code generation, Monaco editing, live preview, undo/redo and downloada
 | ⚔️ Competitive programming | LeetCode 1863 (top 5.93%) · CodeChef 1656 |
 | 🛡️ Competitions | Winner of 10+ intra-college competitions |
 | 📚 SAP Learning | Learning Basic ABAP Programming (Beginner Level) · June 2026 |
-| 👑 Leadership | Founder & team lead, Code Resol; organized Code to Cloud AI Edition with GDG Hyderabad |
+| 👑 Leadership | Founder & team lead, Code Resol; Placement Coordinator |
 
 <sub>Ratings and ranks are previously reported milestones, not live rankings.</sub>
 
@@ -312,6 +313,8 @@ Prompt-to-code generation, Monaco editing, live preview, undo/redo and downloada
 [![Email](https://img.shields.io/badge/EMAIL-SEND_A_RAVEN-C9A227?style=for-the-badge&logo=gmail&labelColor=161016)](mailto:vadlaabhilashchary3333@gmail.com)
 
 **Winter is coming. So is my next deploy.**
+
+*Built by Abhilash Chary*
 
 ⚔️ ━━━━━━━━━━━ 👑 ━━━━━━━━━━━ ⚔️
 
