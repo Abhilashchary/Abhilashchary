@@ -1,13 +1,6 @@
-<!-- 
-  HOW TO USE:
-  1. On GitHub create a NEW PUBLIC repo named exactly:  Abhilashchary
-  2. Tick "Add a README file", then replace its contents with this file.
-  3. Commit. It now appears at the top of github.com/Abhilashchary
--->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:5c0a0a,100:c9a227&height=230&section=header&text=ABHILASH%20CHARY%20VADLA&fontSize=44&fontColor=f5deb3&fontAlignY=38&desc=Lord%20of%20Code%20Resol%20%7C%20Keeper%20of%20the%20Repositories%20%7C%20Breaker%20of%20Bugs&descSize=16&descColor=c9a227&descAlignY=58" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:5c0a0a,100:c9a227&height=230&section=header&text=ABHILASH%20CHARY%20VADLA&fontSize=44&fontColor=f5deb3&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%2FML%20%7C%20Founder%20of%20Code%20Resol&descSize=16&descColor=c9a227&descAlignY=58" width="100%"/>
 
 <a href="https://github.com/Abhilashchary">
   <img src="https://readme-typing-svg.demolab.com?font=Cinzel&weight=700&size=24&duration=3200&pause=900&color=C9A227&center=true&vCenter=true&width=760&lines=%E2%9A%94%EF%B8%8F+A+Commit+Always+Pays+Its+Debts;%F0%9F%90%89+Full-Stack+%C2%B7+AI%2FML+%C2%B7+Systems;%F0%9F%A6%81+LeetCode+1863+%C2%B7+Top+5.93%25;%F0%9F%90%BA+Winter+Is+Coming...+So+Is+My+Next+Deploy;%F0%9F%91%91+Founder+%26+Team+Lead+%E2%80%94+Code+Resol" alt="Typing SVG" />
@@ -35,7 +28,7 @@ arsenal:   [C++, Java, Python, SQL, React, TypeScript, Supabase]
 currently: Forging full-stack products, AI tools and a strong DSA arsenal
 ```
 
-I am a Computer Science undergraduate who has built **15+ projects** across ERP systems, marketplaces, AI-assisted developer tools and EdTech. I turn a client's vague scroll of requirements into a working MVP, and I have been known to rescue a laptop or two along the way. I also organize workshops and hackathons, because a kingdom is only as strong as the bannermen it trains.
+Computer Science undergraduate and founder of **Code Resol**, building full-stack products, AI-assisted developer tools and applied machine learning prototypes. My work spans marketplaces, ERP, EdTech, file management and deployment automation. I enjoy turning requirements into working MVPs, solving algorithmic problems and organizing technical workshops and hackathons.
 
 ---
 
@@ -47,25 +40,29 @@ I am a Computer Science undergraduate who has built **15+ projects** across ERP 
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=cpp,java,python,mysql,react,ts,tailwind,postgres,supabase,vercel,netlify,github,git,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=cpp,java,python,mysql,react,ts,tailwind,postgres,supabase,fastapi,docker,githubactions,vercel,netlify,github,git,vscode&theme=dark" />
 
 </div>
+
+**Applied ML & delivery:** scikit-learn · FastAPI · Streamlit · Docker · GitHub Actions · Render
 
 **Strong subjects:** Data Structures & Algorithms · OOP · DBMS · Computer Networks · Operating Systems · Software Engineering
 
 ---
 
-## 🗡️ &nbsp;Conquests (Key Projects)
+## 🗡️ &nbsp;Conquests (Featured Projects)
 
-| Conquest | Banner | Tale of the Battle |
+| Project | Engineering focus | Highlights |
 |:--|:--|:--|
-| **👑 Karmik Pro** | `React` `TypeScript` `Supabase` `Leaflet` `React Query` | A role-based **hyperlocal gig marketplace**. Location-aware job discovery, Leaflet maps, distance filters, applications, ratings, earnings, Realtime chat and a rule-based recommendation engine. It earned revenue for the college and grew into my B.Tech major project. |
-| **🏛️ Virat ERP** | `React` `TypeScript` `Supabase` `PostgreSQL` `Tailwind` | Full-stack **inventory and billing ERP**. Stock validation, low-stock and expiry alerts, printable invoices, searchable bill history, real-time sync and revenue dashboards. |
-| **📜 ResolGate** | `AI-assisted EdTech` | Academic-resource repository with **AI-assisted moderation** workflows. |
-| **🧠 AlgoMind** | `AI DSA Platform` | Learning platform with **120+ problems**, problem-solving workflows and AI code review. |
-| **🔮 HyperWeb AI** | `AI Web Generator` | Turns natural-language requirements into **HTML/CSS/JS with live preview**. |
+| **[Karmik Pro](https://github.com/Abhilashchary/karmik-pro)** · [Demo](https://karmik-pro.vercel.app/dashboard) | React, TypeScript, Supabase, Leaflet | Hyperlocal gig marketplace with role-based access, geospatial discovery, real-time messaging and recommendations. B.Tech major project. |
+| **[Virat ERP](https://github.com/Abhilashchary/virat-erp)** | React, TypeScript, PostgreSQL, Supabase | Inventory and billing, stock validation, printable invoices and revenue dashboards. |
+| **[AlgoMind](https://github.com/Abhilashchary/algomind)** · [Demo](https://algomind.lovable.app/) | React, TypeScript, AI | Structured DSA practice, progress tracking and AI-assisted code and complexity analysis. |
+| **[HyperWeb AI](https://github.com/Abhilashchary/hyperweb-ai-studio)** | Gemini, React, Monaco, Supabase | Prompt-to-web-code generation, isolated live preview, responsive testing and ZIP export. |
+| **[ResolGate](https://github.com/Abhilashchary/code-resol-vault)** | AI moderation, file management | Hierarchical file sharing, admin approval workflows and expiring download links. |
+| **[Student Dropout Predictor](https://github.com/Abhilashchary/AI-ML-DROPOUT_PREDICTOR-ORG)** | Python, scikit-learn, FastAPI, Streamlit | Random forest inference API and risk dashboard; proof of concept using synthetic, heuristic-labeled data. |
+| **[DevOps Daily](https://github.com/Abhilashchary/DEVOPS-DAILY)** · [Demo](https://devops-daily.onrender.com) | Docker, GitHub Actions, Render | Containerized web application demonstrating automated build and deployment workflows. |
 
-> 🔗 *Pin your favourite repos above this section so visitors can click straight into the battlefield.*
+[Explore all repositories](https://github.com/Abhilashchary?tab=repositories)
 
 ---
 
@@ -74,7 +71,7 @@ I am a Computer Science undergraduate who has built **15+ projects** across ERP 
 - 🥇 **Best Project Award** — TIP Expo 2025 (CMRTC)
 - 📜 **Best Paper Award** — Cima 2026
 - 💎 **Smart Interviews Diamond** — Global Rank 1041
-- ⚡ **LeetCode 1863** (Top 5.93%) &nbsp;·&nbsp; **CodeChef 1656**
+- ⚡ **LeetCode 1863** (Top 5.93%, previously reported) &nbsp;·&nbsp; **CodeChef 1656**
 - 🛡️ **Winner of 10+** intra-college competitions
 - 🏰 Organized *Code to Cloud AI Edition* with **GDG Hyderabad**, plus hackathons; Executive Team member in college tech clubs
 
@@ -90,6 +87,7 @@ I am a Computer Science undergraduate who has built **15+ projects** across ERP 
 
 <br/>
 
+[View contribution activity](https://github.com/Abhilashchary)
 
 </div>
 
