@@ -81,6 +81,23 @@ I turn requirements into working MVPs, practice competitive programming and orga
 
 **Why it stands out:** It combines several interconnected business domains and extensive administrative workflows, making it my most comprehensive operations-oriented project in this portfolio.
 
+### 🏰 RESOL GATE — Code Resol Vault
+
+<img src="./assets/spotlight-7.svg" width="100%" alt="Illustrative document management interface" />
+
+**Public source · Cloud document management and moderated file sharing**
+
+React · TypeScript · Supabase · PostgreSQL · Tailwind CSS · React Query
+
+- Hierarchical folders, bulk file and folder uploads, and progress tracking.
+- Guest submissions, administrator review workflows, file previews, favorites and recent files.
+- Token-based sharing with configurable expiry and download limits in the interface.
+- Relational metadata, object storage and versioned database migrations.
+
+**Engineering signal:** Document lifecycle management, moderation workflows and storage integration. Prototype; authentication and backend authorization hardening remain in progress. Use non-sensitive sample files only.
+
+[**Open live application ↗**](https://resolgate.vercel.app/) · [View source ↗](https://github.com/Abhilashchary/code-resol-vault)
+
 ### 🐺 KARMIK PRO — Location-Aware Gig Marketplace
 
 <img src="./assets/spotlight-2.svg" width="100%" alt="" />
@@ -160,6 +177,13 @@ I turn requirements into working MVPs, practice competitive programming and orga
 - Byte/bit conversion, image processing and payload validation.
 
 **Engineering signal:** Byte-level manipulation, cryptographic API integration and browser image processing. *A prototype, not a professionally audited security product.*
+
+### 🌐 Live applications
+
+- [RESOL GATE — open application ↗](https://resolgate.vercel.app/)
+- [Karmik Pro — open application ↗](https://karmik-pro.vercel.app/dashboard)
+- [AlgoMind — open application ↗](https://algomind.lovable.app/)
+- [Resol Typer — open application ↗](https://abhilashchary.github.io/resol-typer/)
 
 ### 🏰 Other notable engineering work
 
