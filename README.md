@@ -165,20 +165,21 @@ React · TypeScript · Supabase · PostgreSQL · Tailwind CSS · React Query
 
 [Explore CryptoLang source ↗](https://github.com/Abhilashchary/CryptoLang)
 
-### 🦅 RESUMEML — Intelligent Resume Matching
+### RESOL TYPER — Typing Practice
 
-<img src="./assets/spotlight-5.svg" width="100%" alt="" />
+**Public source** · Web application
 
-**Private source · Applied NLP prototype**
+Browser-based typing practice and skill development.
 
-![React](https://img.shields.io/badge/React-25212A?style=flat-square&labelColor=25212A&color=25212A) ![TypeScript](https://img.shields.io/badge/TypeScript-25212A?style=flat-square&labelColor=25212A&color=25212A) ![TF-IDF](https://img.shields.io/badge/TF--IDF-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Cosine similarity](https://img.shields.io/badge/Cosine%20similarity-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Gemini](https://img.shields.io/badge/Gemini-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Supabase Edge Functions](https://img.shields.io/badge/Supabase%20Edge%20Functions-25212A?style=flat-square&labelColor=25212A&color=25212A)
+[Open live application ↗](https://abhilashchary.github.io/resol-typer/) · [View source ↗](https://github.com/Abhilashchary/resol-typer)
 
-- Browser-side PDF, DOCX and TXT document extraction.
-- Custom TF-IDF implementation in TypeScript and cosine similarity scores.
-- Backend-assisted AI summaries and job-description language review.
-- Ranked results, visualizations and explanations.
+### HYPERWEB AI — AI Website Builder
 
-**Engineering signal:** Implementing text-ranking mathematics, document processing and hybrid deterministic/AI pipelines. *Scores represent content similarity—not hiring suitability.*
+**Public source** · React · Gemini · Monaco
+
+Prompt-to-code generation, Monaco editing, live preview, undo/redo and downloadable output.
+
+[Open live application ↗](https://hyperwebai.vercel.app/) · [View source ↗](https://github.com/Abhilashchary/hyperweb-ai-studio)
 
 ### 🛡️ SECURE IMAGE STEGANOGRAPHY — Encrypted Data Hiding
 
@@ -210,6 +211,8 @@ React · TypeScript · Supabase · PostgreSQL · Tailwind CSS · React Query
 - [Resol Typer — open application ↗](https://abhilashchary.github.io/resol-typer/)
 
 ### 🏰 Other notable engineering work
+
+**ResumeML** · Private applied NLP prototype: PDF/DOCX/TXT extraction, TF-IDF, cosine similarity and AI-assisted summaries.
 
 | Project | Evidence of depth |
 |:--|:--|
