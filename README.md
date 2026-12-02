@@ -28,11 +28,11 @@
 
 **Abhilash Chary Vadla** — Computer Science undergraduate at CMR Technical Campus, founder & team lead of **Code Resol**, and a builder of full-stack applications, AI-assisted tools and applied ML prototypes.
 
-I turn requirements into working MVPs, practice competitive programming and organize technical workshops and hackathons.
+I turn requirements into working MVPs, practice competitive programming and organize technical workshops and hackathons. My portfolio includes 15+ projects across ERP, marketplaces, AI-assisted developer tools and EdTech, with experience in client communication, freelance technical services and startup MVP development.
 
 | ⚔️ Calling | 🛡️ Foundation | 👑 House words |
 |:--|:--|:--|
-| Full-stack · AI/ML · Systems | B.Tech CSE · CGPA 8.8 | Ship it. Then ship it better. |
+| Full-stack · AI/ML · Systems | B.Tech CSE · CGPA 8.79 | Ship it. Then ship it better. |
 
 ---
 
@@ -54,7 +54,77 @@ I turn requirements into working MVPs, practice competitive programming and orga
 
 ---
 
-## 🗡️ III · The Conquests — Featured Engineering Projects
+## 👑 III · Legendary Conquests — Flagship Engineering
+
+> Selected projects that demonstrate product ownership, system design, data modeling and applied AI. Private source code is withheld; these are portfolio-level case studies.
+
+### 🦁 VIRAT ERP — Enterprise Inventory & Billing
+**Private repository · Full-stack business application**
+
+`React` · `TypeScript` · `Supabase` · `PostgreSQL` · `Tailwind CSS`
+
+**Problem:** Bring inventory, sales and billing workflows together in a single application.
+
+- Relational product, category, bill and bill-item workflows.
+- Stock validation, low-stock and expiry monitoring.
+- Customer and payment capture, searchable bill history and printable invoices.
+- Real-time synchronization and dashboard metrics for revenue, sales, products and unique customers.
+
+**Engineering depth:** Relational data modeling, business-rule validation, real-time data synchronization and operational reporting.
+
+### 🐺 Karmik Pro — Hyperlocal Gig Marketplace
+**Private repository · B.Tech major project · Organization-oriented development**
+
+`React` · `TypeScript` · `Supabase` · `Leaflet` · `React Query`
+
+**Problem:** Connect local workers and employers through a location-aware marketplace.
+
+- Worker and employer roles, job posting, applications, assignments and completion workflows.
+- Browser geolocation, interactive maps and distance-based discovery.
+- Real-time chat, notifications, ratings and earnings dashboards.
+- Rule-based job recommendations using skills, distance, pay, urgency and recency.
+- Documented role-based access and database row-level security.
+
+**Engineering depth:** Geospatial discovery, multi-role product design, real-time communication and recommendation logic.
+
+**Practical context:** Developed for an organization and later extended into my B.Tech major project.
+
+[Explore live demo ↗](https://karmik-pro.vercel.app/dashboard)
+
+### 🐉 ResumeML — Intelligent Resume Screening
+**Private repository · Applied NLP / AI prototype**
+
+`React` · `TypeScript` · `TF-IDF` · `Cosine Similarity` · `Gemini` · `Supabase Edge Functions`
+
+**Problem:** Help reviewers compare resume content against job descriptions and identify potentially exclusionary language.
+
+- Browser-side PDF, DOCX and TXT parsing.
+- Custom TypeScript TF-IDF vectorization and cosine similarity scoring.
+- AI-assisted candidate summaries and job-description bias flags.
+- Results interface with score visualization and contextual explanations.
+
+**Engineering depth:** Text processing, mathematical similarity scoring, AI integration and separation of client-side and server-side responsibilities.
+
+*Similarity scores measure textual overlap, not candidate quality; this is a decision-support prototype, not a validated hiring system.*
+
+### 🛡️ ResolGate — Academic Resource Management
+**Public repository · AI-assisted EdTech platform**
+
+`React` · `AI-assisted moderation` · `File management`
+
+- Academic resource organization and controlled sharing.
+- AI-assisted content moderation and administrator approval workflows.
+- Expiring sharing links and resource-management interfaces.
+
+**Engineering depth:** Workflow modeling, access management and AI-assisted content review.
+
+[Explore repository ↗](https://github.com/Abhilashchary/code-resol-vault)
+
+<sub>Project capabilities are based on résumé and repository documentation; implementation, security and production performance have not been independently audited.</sub>
+
+---
+
+## 🗡️ IV · The Conquests — More Engineering Projects
 
 <table>
 <tr><td width="50%" valign="top"><h3>🐉 CryptoLang</h3><p><code>Compiler design · Python · Cryptography</code></p><p>A domain-specific language and compiler workbench for cryptographic operations.</p><a href="https://github.com/Abhilashchary/CryptoLang"><b>Explore repository ↗</b></a></td><td width="50%" valign="top"><h3>🐺 AlgoMind</h3><p><code>React · TypeScript · AI</code></p><p>Structured DSA practice, progress tracking and AI-assisted code review.</p><a href="https://github.com/Abhilashchary/algomind"><b>Explore repository ↗</b></a> · <a href="https://algomind.lovable.app/">Live demo ↗</a></td></tr>
@@ -76,7 +146,7 @@ I turn requirements into working MVPs, practice competitive programming and orga
 
 </details>
 
-### 🔒 IV · Beyond the Wall — Private Portfolio
+### 🔒 V · Beyond the Wall — Private Portfolio
 
 Selected project summaries and anonymized descriptions of private work. Source code and private links are intentionally withheld.
 
@@ -100,7 +170,7 @@ Selected project summaries and anonymized descriptions of private work. Source c
 
 ---
 
-## 🏆 V · The Battle Record
+## 🏆 VI · The Battle Record
 
 | Distinction | Achievement |
 |:--|:--|
@@ -109,13 +179,14 @@ Selected project summaries and anonymized descriptions of private work. Source c
 | 💎 Smart Interviews Diamond | Global rank 1041 |
 | ⚔️ Competitive programming | LeetCode 1863 (top 5.93%) · CodeChef 1656 |
 | 🛡️ Competitions | Winner of 10+ intra-college competitions |
+| 📚 SAP Learning | Learning Basic ABAP Programming (Beginner Level) · June 2026 |
 | 👑 Leadership | Founder & team lead, Code Resol; organized Code to Cloud AI Edition with GDG Hyderabad |
 
 <sub>Ratings and ranks are previously reported milestones, not live rankings.</sub>
 
 ---
 
-## 📊 VI · The Maester's Ledger
+## 📊 VII · The Maester's Ledger
 
 <div align="center">
 
@@ -127,7 +198,7 @@ Selected project summaries and anonymized descriptions of private work. Source c
 
 ---
 
-## 🐦‍⬛ VII · Send a Raven
+## 🐦‍⬛ VIII · Send a Raven
 
 <div align="center">
 
