@@ -217,6 +217,9 @@ Prompt-to-code generation, Monaco editing, live preview, undo/redo and downloada
 
 ## 🗡️ IV · The Conquests — Engineering Gallery
 
+[**Explore the Royal Repository Atlas — all 47 repositories organized by domain**](./REPOSITORIES.md)
+
+
 <table>
 <tr><td width="50%" valign="top"><h3>🐺 AlgoMind · Public</h3><p>AI-assisted DSA learning.</p><a href="https://github.com/Abhilashchary/algomind">Source ↗</a> · <a href="https://algomind.lovable.app/">Live preview ↗</a></td><td width="50%" valign="top"><h3>🌐 Work Tracker Hub · Private</h3><p>Role-specific operations workflows.</p><a href="https://work-tracker-hub.vercel.app/">Live preview ↗</a></td></tr>
 <tr><td width="50%" valign="top"><h3>🦁 Hybrid Defect Prediction · Public</h3><p>Random Forest and PSO.</p><a href="https://github.com/Abhilashchary/Hybrid-Defect-Prediction">Source ↗</a></td><td width="50%" valign="top"><h3>⚒️ DevOps Daily · Public</h3><p>Docker and GitHub Actions.</p><a href="https://github.com/Abhilashchary/DEVOPS-DAILY">Source ↗</a></td></tr>
