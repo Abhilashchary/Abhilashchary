@@ -4,7 +4,7 @@
 
 ### ⚔️ A COMMIT ALWAYS PAYS ITS DEBTS ⚔️
 
-[Portfolio](https://abhilashchary.github.io/portfolio/) · [LinkedIn](https://linkedin.com/in/coderesol/) · [Repositories](https://github.com/Abhilashchary?tab=repositories) · [Email](mailto:vadlaabhilashchary3333@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-C9A227?style=for-the-badge&logo=googlechrome&logoColor=101016)](https://abhilashchary.github.io/portfolio/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-781F2B?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/coderesol/) [![Repositories](https://img.shields.io/badge/Repositories-24232B?style=for-the-badge&logo=github&logoColor=E6C77C)](https://github.com/Abhilashchary?tab=repositories) [![Email](https://img.shields.io/badge/Email-C9A227?style=for-the-badge&logo=gmail&logoColor=101016)](mailto:vadlaabhilashchary3333@gmail.com)
 
 ![House](https://img.shields.io/badge/HOUSE-CODE_RESOL-C9A227?style=for-the-badge&labelColor=161016)
 ![Realm](https://img.shields.io/badge/REALM-HYDERABAD-781F2B?style=for-the-badge&labelColor=161016)
@@ -12,7 +12,7 @@
 
 </div>
 
----
+<img src="./assets/realm-divider.svg" width="100%" alt="" />
 
 <div align="center">
 
@@ -34,7 +34,7 @@ I turn requirements into working MVPs, practice competitive programming and orga
 |:--|:--|:--|
 | Full-stack · AI/ML · Systems | B.Tech CSE · CGPA 8.79 | Ship it. Then ship it better. |
 
----
+<img src="./assets/realm-divider.svg" width="100%" alt="" />
 
 ## 🐉 II · The Great Houses — Technical Arsenal
 
@@ -52,7 +52,7 @@ I turn requirements into working MVPs, practice competitive programming and orga
 
 **Foundations:** DSA · OOP · DBMS · Computer Networks · Operating Systems · Software Engineering
 
----
+<img src="./assets/realm-divider.svg" width="100%" alt="" />
 
 ## 👑 III · Legendary Conquests — Engineering Spotlights
 
@@ -60,9 +60,11 @@ I turn requirements into working MVPs, practice competitive programming and orga
 
 ### 🦁 THE IRON THRONE · VIRAT ERP — Workforce & Contractor Operations
 
+<img src="./assets/spotlight-1.svg" width="100%" alt="" />
+
 **Flagship project · Private source · Multi-role operations platform**
 
-`React 19` · `TypeScript` · `Express` · `Firebase / Firestore REST` · `XLSX` · `JSZip` · `Tailwind CSS`
+![React 19](https://img.shields.io/badge/React%2019-25212A?style=flat-square&labelColor=25212A&color=25212A) ![TypeScript](https://img.shields.io/badge/TypeScript-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Express](https://img.shields.io/badge/Express-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Firebase / Firestore REST](https://img.shields.io/badge/Firebase%20%2F%20Firestore%20REST-25212A?style=flat-square&labelColor=25212A&color=25212A) ![XLSX](https://img.shields.io/badge/XLSX-25212A?style=flat-square&labelColor=25212A&color=25212A) ![JSZip](https://img.shields.io/badge/JSZip-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-25212A?style=flat-square&labelColor=25212A&color=25212A)
 
 **What it tackles:** Workforce administration across contractors, contracts and companies—bringing employee records, assignments, operational reports and audits into one application.
 
@@ -81,9 +83,11 @@ I turn requirements into working MVPs, practice competitive programming and orga
 
 ### 🐺 KARMIK PRO — Location-Aware Gig Marketplace
 
+<img src="./assets/spotlight-2.svg" width="100%" alt="" />
+
 **Private source · Organization-focused build · B.Tech major project**
 
-`React` · `TypeScript` · `Supabase` · `PostgreSQL` · `Leaflet` · `React Query`
+![React](https://img.shields.io/badge/React-25212A?style=flat-square&labelColor=25212A&color=25212A) ![TypeScript](https://img.shields.io/badge/TypeScript-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Supabase](https://img.shields.io/badge/Supabase-25212A?style=flat-square&labelColor=25212A&color=25212A) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Leaflet](https://img.shields.io/badge/Leaflet-25212A?style=flat-square&labelColor=25212A&color=25212A) ![React Query](https://img.shields.io/badge/React%20Query-25212A?style=flat-square&labelColor=25212A&color=25212A)
 
 - **Two-sided marketplace:** Employer job posting, worker discovery, applications and assignment status.
 - **Geospatial matching:** Interactive maps, browser geolocation, location selection and distance filters.
@@ -97,9 +101,11 @@ I turn requirements into working MVPs, practice competitive programming and orga
 
 ### ⚔️ VIRAT BILLING SOFTWARE — Inventory, Sales & Checkout
 
+<img src="./assets/spotlight-3.svg" width="100%" alt="" />
+
 **Separate private repository · Retail business workflow**
 
-`React` · `TypeScript` · `Supabase` · `PostgreSQL` · `Tailwind CSS`
+![React](https://img.shields.io/badge/React-25212A?style=flat-square&labelColor=25212A&color=25212A) ![TypeScript](https://img.shields.io/badge/TypeScript-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Supabase](https://img.shields.io/badge/Supabase-25212A?style=flat-square&labelColor=25212A&color=25212A) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-25212A?style=flat-square&labelColor=25212A&color=25212A)
 
 - Product and category management, searchable product lists and stock alerts.
 - Shopping cart, customer details, invoicing and searchable bill history.
@@ -111,9 +117,11 @@ I turn requirements into working MVPs, practice competitive programming and orga
 
 ### 🐉 CRYPTOLANG — Cryptography DSL & Compiler
 
+<img src="./assets/spotlight-4.svg" width="100%" alt="" />
+
 **Public source · Compiler design + application security**
 
-`Python` · `Lexer` · `Recursive-descent parser` · `AST` · `Intermediate representation` · `Static analysis`
+![Python](https://img.shields.io/badge/Python-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Lexer](https://img.shields.io/badge/Lexer-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Recursive-descent parser](https://img.shields.io/badge/Recursive--descent%20parser-25212A?style=flat-square&labelColor=25212A&color=25212A) ![AST](https://img.shields.io/badge/AST-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Intermediate representation](https://img.shields.io/badge/Intermediate%20representation-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Static analysis](https://img.shields.io/badge/Static%20analysis-25212A?style=flat-square&labelColor=25212A&color=25212A)
 
 - Lexer, parser, semantic analysis, symbol tables and execution pipeline.
 - Crypto-oriented language constructs and a web-based compiler workbench.
@@ -126,9 +134,11 @@ I turn requirements into working MVPs, practice competitive programming and orga
 
 ### 🦅 RESUMEML — Intelligent Resume Matching
 
+<img src="./assets/spotlight-5.svg" width="100%" alt="" />
+
 **Private source · Applied NLP prototype**
 
-`React` · `TypeScript` · `TF-IDF` · `Cosine similarity` · `Gemini` · `Supabase Edge Functions`
+![React](https://img.shields.io/badge/React-25212A?style=flat-square&labelColor=25212A&color=25212A) ![TypeScript](https://img.shields.io/badge/TypeScript-25212A?style=flat-square&labelColor=25212A&color=25212A) ![TF-IDF](https://img.shields.io/badge/TF--IDF-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Cosine similarity](https://img.shields.io/badge/Cosine%20similarity-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Gemini](https://img.shields.io/badge/Gemini-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Supabase Edge Functions](https://img.shields.io/badge/Supabase%20Edge%20Functions-25212A?style=flat-square&labelColor=25212A&color=25212A)
 
 - Browser-side PDF, DOCX and TXT document extraction.
 - Custom TF-IDF implementation in TypeScript and cosine similarity scores.
@@ -139,9 +149,11 @@ I turn requirements into working MVPs, practice competitive programming and orga
 
 ### 🛡️ SECURE IMAGE STEGANOGRAPHY — Encrypted Data Hiding
 
+<img src="./assets/spotlight-6.svg" width="100%" alt="" />
+
 **Private source · Browser-side security prototype**
 
-`TypeScript` · `Web Crypto API` · `PBKDF2` · `AES-GCM` · `Canvas API`
+![TypeScript](https://img.shields.io/badge/TypeScript-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Web Crypto API](https://img.shields.io/badge/Web%20Crypto%20API-25212A?style=flat-square&labelColor=25212A&color=25212A) ![PBKDF2](https://img.shields.io/badge/PBKDF2-25212A?style=flat-square&labelColor=25212A&color=25212A) ![AES-GCM](https://img.shields.io/badge/AES--GCM-25212A?style=flat-square&labelColor=25212A&color=25212A) ![Canvas API](https://img.shields.io/badge/Canvas%20API-25212A?style=flat-square&labelColor=25212A&color=25212A)
 
 - Passphrase-derived encryption and authenticated decryption using browser cryptographic APIs.
 - Image-based message embedding and extraction.
@@ -165,7 +177,7 @@ I turn requirements into working MVPs, practice competitive programming and orga
 
 <sub>These descriptions are grounded in repository trees and selected implementation files, with project documentation used as supporting context. They do not assert independent security testing, performance benchmarks or production readiness.</sub>
 
----
+<img src="./assets/realm-divider.svg" width="100%" alt="" />
 
 ## 🗡️ IV · The Conquests — Public Code Gallery
 
@@ -209,7 +221,7 @@ I turn requirements into working MVPs, practice competitive programming and orga
 
 [Explore public repositories](https://github.com/Abhilashchary?tab=repositories)
 
----
+<img src="./assets/realm-divider.svg" width="100%" alt="" />
 
 ## 🏆 VI · The Battle Record
 
@@ -225,7 +237,7 @@ I turn requirements into working MVPs, practice competitive programming and orga
 
 <sub>Ratings and ranks are previously reported milestones, not live rankings.</sub>
 
----
+<img src="./assets/realm-divider.svg" width="100%" alt="" />
 
 ## 📊 VII · The Maester's Ledger
 
@@ -237,7 +249,7 @@ I turn requirements into working MVPs, practice competitive programming and orga
 
 </div>
 
----
+<img src="./assets/realm-divider.svg" width="100%" alt="" />
 
 ## 🐦‍⬛ VIII · Send a Raven
 
